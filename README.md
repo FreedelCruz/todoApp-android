@@ -2,8 +2,6 @@
 
 Une application Android native de gestion de tâches ("TodoApp") développée selon le modèle architectural MVVM avec découpage modulaire en XML, navigation Single Activity / Fragments, persistance locale dans une base **SQLite embarquée via Jetpack Room**, et gestion d'état réactive via `StateFlow` et `ViewBinding`.
 
-> **Note GitHub / Rendu :** Veuillez ajouter `@beryl-07` comme collaborateur sur le dépôt GitHub.
-
 ---
 
 ## 1. Prise en main et Installation
